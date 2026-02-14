@@ -21,3 +21,4 @@ plt.xlabel("Heart Rate (bpm)")
 plt.ylabel("Calories")
 plt.savefig("heartrate_vs_calories.png")  # saves image
 plt.show()
+
